@@ -1,5 +1,5 @@
 /** Public page definitions shared by the router and static build. No hash URLs in SEO. */
-export const SITE_URL = "https://infinity-auto-glass-parts.vercel.app";
+export const SITE_URL = "https://www.infinityautoglass.co.za";
 export const HERO_URL = `${SITE_URL}/assets/hero-workshop.webp`;
 export const routes = {
   home: {
