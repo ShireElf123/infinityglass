@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.backup
+assets-backup/
+test-results/
+playwright-report/
+
+public/assets/
